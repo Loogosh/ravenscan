@@ -1,0 +1,16 @@
+## Interface: 11402
+## Title: |cff33ff99RavenScan|r
+## Notes: Cursive-like list of nearby units via RavenEra ScanUnits2ReqN/PollN
+## Version: 0.1.0
+## Author: Raven
+## SavedVariables: RavenScanDB
+## OptionalDeps: ElvUI, Questie, GatherMate2
+## DefaultState: enabled
+
+Core.lua
+RareDB.lua
+Scan.lua
+UI.lua
+SecureOverlay.lua
+TargetMinimap.lua
+Options.lua
