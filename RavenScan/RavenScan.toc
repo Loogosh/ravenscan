@@ -1,6 +1,6 @@
 ## Interface: 11402
 ## Title: |cff33ff99RavenScan|r
-## Notes: Cursive-like list of nearby units via RavenEra ScanUnits2ReqN/PollN
+## Notes: Cursive-like list of nearby units via RavenEra ScanUnits2ReqN/PollN. Requires RavenEra DLL: https://github.com/Loogosh/RavenEra
 ## Version: 0.1.0
 ## Author: Raven
 ## SavedVariables: RavenScanDB
